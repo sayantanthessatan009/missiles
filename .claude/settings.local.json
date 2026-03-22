@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd C:/Users/sayan/missiles/frontend && npm install)",
+      "Bash(cd C:/Users/sayan/missiles/frontend && npx tsc --noEmit 2>&1 | head -50)",
+      "Bash(cd C:/Users/sayan/missiles/frontend && npx tsc --noEmit 2>&1)",
+      "Bash(cd C:/Users/sayan/missiles/backend && npx tsc --noEmit 2>&1)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(node -e \":*)"
+    ]
+  }
+}
